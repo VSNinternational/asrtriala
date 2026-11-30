@@ -1,0 +1,15 @@
+citHeader("To cite ASRtriala in publications use:")
+
+bibentry(
+  bibtype = "Manual",
+  title   = "ASRtriala: An R package with complementary functions for single and multi-environment trial analyses",
+  author  = c(
+    as.person("Salvador A. Gezan"),
+    as.person("Giovanni Galli"),
+    as.person("Darren Murray")),
+  year     = 2026,
+  organization = "VSN International",
+  address = "Hemel Hempstead, United Kingdom",
+  note = paste("Version", meta$Version),
+  textVersion = paste0("Gezan, S.A., Galli, G., and Murray, D. 2026. ASRtriala: An R package with complementary functions for single and multi-environment trial analyses. Version ", meta$Version, ". VSN International, Hemel Hempstead, United Kingdom.")
+)
